@@ -1,3 +1,5 @@
+# Script 1: Application log analyzer
+
 import os
 
 
