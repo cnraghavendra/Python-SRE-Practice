@@ -1,0 +1,7 @@
+cat > logs/application.log << 'EOF'
+2026-12-13 10:00:01 INFO Application started
+2026-12-13 10:01:01 INFO Database connected
+2026-12-13 10:02:01 ERROR Database connection failed
+2026-12-13 10:03:01 WARNING High memory usage
+2026-12-13 10:04:01 ERROR API request failed
+2026-12-13 10:05:01 INFO Application running
