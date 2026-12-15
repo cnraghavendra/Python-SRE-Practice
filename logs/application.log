@@ -5,3 +5,9 @@ cat > logs/application.log << 'EOF'
 2026-12-13 10:03:01 WARNING High memory usage
 2026-12-13 10:04:01 ERROR API request failed
 2026-12-13 10:05:01 INFO Application running
+INFO Application started
+ERROR Database connection failed
+INFO Retry initiated
+CRITICAL Payment service unavailable
+ERROR API timeout
+INFO Application recovered

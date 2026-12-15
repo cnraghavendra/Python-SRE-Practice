@@ -5,9 +5,10 @@
 import subprocess
 import json
 
-NAMESPACE = "chai-app"
-#DEPLOYMENT = "jenkins-demo"
-DEPLOYMENT = "chai-app"
+NAMESPACE = "default"
+#NAMESPACE = "chai-app"
+DEPLOYMENT = "jenkins-demo"
+#DEPLOYMENT = "chai-app"
 
 
 def run_kubectl(command):
